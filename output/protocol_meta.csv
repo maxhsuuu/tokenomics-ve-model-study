@@ -1,0 +1,6 @@
+protocol,group,meta_slug,series_key,mcap,category,chain
+Curve,ve,curve-dex,curve-dex,,Dexs,Ethereum
+Pendle,ve,pendle,pendle,287427614.85936743,Yield,Ethereum
+Aave V2,non-ve,aave-v2,aave-v2,2313844113.153958,Lending,Ethereum
+Uniswap V3,non-ve,uniswap-v3,uniswap-v3,,Dexs,Ethereum
+Sky Lending,non-ve,sky-lending,sky-lending,,CDP,Ethereum

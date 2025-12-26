@@ -1,0 +1,29 @@
+base_url: "https://api.llama.fi"
+
+window_days: 180
+
+protocols:
+  - name: "Curve"
+    meta_slug: "curve-dex"
+    series_key: "curve-dex"
+    group: "ve"
+
+  - name: "Pendle"
+    meta_slug: "pendle"
+    series_key: "pendle"
+    group: "ve"
+
+  - name: "Aave V2"
+    meta_slug: "aave-v2"
+    series_key: "aave-v2"
+    group: "non-ve"
+
+  - name: "Uniswap V3"
+    meta_slug: "uniswap-v3"
+    series_key: "uniswap-v3"
+    group: "non-ve"
+
+  - name: "Sky Lending"
+    meta_slug: "sky-lending"
+    series_key: "sky-lending"
+    group: "non-ve"

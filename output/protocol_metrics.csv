@@ -1,0 +1,6 @@
+protocol,group,daily_fees_mean,daily_fees_cv,fees_annualized,mcap,category,mcap_to_fees,daily_holders_rev_mean,daily_revenue_mean,implied_yield_source,implied_holder_yield
+Aave V2,non-ve,2452.6187845303866,0.3363586143498597,895205.8563535911,2313844113.153958,Lending,2584.706184317039,,,revenue_proxy,
+Curve,ve,158748.73480662983,1.0754374979461854,57943288.20441989,,Dexs,,,,revenue_proxy,
+Pendle,ve,133798.68508287292,2.496523879164335,48836520.05524862,287427614.85936743,Yield,5.885505653027721,,,revenue_proxy,
+Sky Lending,non-ve,1147326.7458563535,0.10042133048126675,418774262.23756903,,CDP,,,,revenue_proxy,
+Uniswap V3,non-ve,1938729.8508287293,0.40996397354227254,707636395.5524862,,Dexs,,,,revenue_proxy,

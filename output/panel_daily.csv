@@ -1,0 +1,906 @@
+date,daily_fees,protocol,group
+2025-06-28,99127,Curve,ve
+2025-06-29,77481,Curve,ve
+2025-06-30,53088,Curve,ve
+2025-07-01,35783,Curve,ve
+2025-07-02,78254,Curve,ve
+2025-07-03,45484,Curve,ve
+2025-07-04,44064,Curve,ve
+2025-07-05,46777,Curve,ve
+2025-07-06,38056,Curve,ve
+2025-07-07,29442,Curve,ve
+2025-07-08,39071,Curve,ve
+2025-07-09,30519,Curve,ve
+2025-07-10,43305,Curve,ve
+2025-07-11,51360,Curve,ve
+2025-07-12,126339,Curve,ve
+2025-07-13,170432,Curve,ve
+2025-07-14,31349,Curve,ve
+2025-07-15,26068,Curve,ve
+2025-07-16,65447,Curve,ve
+2025-07-17,117125,Curve,ve
+2025-07-18,124729,Curve,ve
+2025-07-19,70410,Curve,ve
+2025-07-20,76752,Curve,ve
+2025-07-21,44092,Curve,ve
+2025-07-22,164261,Curve,ve
+2025-07-23,83362,Curve,ve
+2025-07-24,79309,Curve,ve
+2025-07-25,70203,Curve,ve
+2025-07-26,53444,Curve,ve
+2025-07-27,54545,Curve,ve
+2025-07-28,61425,Curve,ve
+2025-07-29,65925,Curve,ve
+2025-07-30,85179,Curve,ve
+2025-07-31,69999,Curve,ve
+2025-08-01,72085,Curve,ve
+2025-08-02,35512,Curve,ve
+2025-08-03,47409,Curve,ve
+2025-08-04,45031,Curve,ve
+2025-08-05,43492,Curve,ve
+2025-08-06,41248,Curve,ve
+2025-08-07,58533,Curve,ve
+2025-08-08,55327,Curve,ve
+2025-08-09,76859,Curve,ve
+2025-08-10,54504,Curve,ve
+2025-08-11,71690,Curve,ve
+2025-08-12,197890,Curve,ve
+2025-08-13,78860,Curve,ve
+2025-08-14,168567,Curve,ve
+2025-08-15,65067,Curve,ve
+2025-08-16,57843,Curve,ve
+2025-08-17,71372,Curve,ve
+2025-08-18,55527,Curve,ve
+2025-08-19,123001,Curve,ve
+2025-08-20,163104,Curve,ve
+2025-08-21,81545,Curve,ve
+2025-08-22,147772,Curve,ve
+2025-08-23,90159,Curve,ve
+2025-08-24,61529,Curve,ve
+2025-08-25,179228,Curve,ve
+2025-08-26,84996,Curve,ve
+2025-08-27,146680,Curve,ve
+2025-08-28,82194,Curve,ve
+2025-08-29,54128,Curve,ve
+2025-08-30,23147,Curve,ve
+2025-08-31,21825,Curve,ve
+2025-09-01,65125,Curve,ve
+2025-09-02,62841,Curve,ve
+2025-09-03,93077,Curve,ve
+2025-09-04,113898,Curve,ve
+2025-09-05,79803,Curve,ve
+2025-09-06,26901,Curve,ve
+2025-09-07,28695,Curve,ve
+2025-09-08,77611,Curve,ve
+2025-09-09,42318,Curve,ve
+2025-09-10,79315,Curve,ve
+2025-09-11,102077,Curve,ve
+2025-09-12,94835,Curve,ve
+2025-09-13,58233,Curve,ve
+2025-09-14,60805,Curve,ve
+2025-09-15,63585,Curve,ve
+2025-09-16,44796,Curve,ve
+2025-09-17,124362,Curve,ve
+2025-09-18,97597,Curve,ve
+2025-09-19,103212,Curve,ve
+2025-09-20,51935,Curve,ve
+2025-09-21,28293,Curve,ve
+2025-09-22,126800,Curve,ve
+2025-09-23,87116,Curve,ve
+2025-09-24,41868,Curve,ve
+2025-09-25,240493,Curve,ve
+2025-09-26,133569,Curve,ve
+2025-09-27,45927,Curve,ve
+2025-09-28,131732,Curve,ve
+2025-09-29,137705,Curve,ve
+2025-09-30,67212,Curve,ve
+2025-10-01,78641,Curve,ve
+2025-10-02,72286,Curve,ve
+2025-10-03,100498,Curve,ve
+2025-10-04,37575,Curve,ve
+2025-10-05,86395,Curve,ve
+2025-10-06,81795,Curve,ve
+2025-10-07,92862,Curve,ve
+2025-10-08,51372,Curve,ve
+2025-10-09,97985,Curve,ve
+2025-10-10,622162,Curve,ve
+2025-10-11,166913,Curve,ve
+2025-10-12,155077,Curve,ve
+2025-10-13,109140,Curve,ve
+2025-10-14,232448,Curve,ve
+2025-10-15,183505,Curve,ve
+2025-10-16,199608,Curve,ve
+2025-10-17,481661,Curve,ve
+2025-10-18,32964,Curve,ve
+2025-10-19,246012,Curve,ve
+2025-10-20,136243,Curve,ve
+2025-10-21,657854,Curve,ve
+2025-10-22,139077,Curve,ve
+2025-10-23,278494,Curve,ve
+2025-10-24,74892,Curve,ve
+2025-10-25,35619,Curve,ve
+2025-10-26,113001,Curve,ve
+2025-10-27,100399,Curve,ve
+2025-10-28,190565,Curve,ve
+2025-10-29,192713,Curve,ve
+2025-10-30,339914,Curve,ve
+2025-10-31,169752,Curve,ve
+2025-11-01,32407,Curve,ve
+2025-11-02,46649,Curve,ve
+2025-11-03,299979,Curve,ve
+2025-11-04,548751,Curve,ve
+2025-11-05,352092,Curve,ve
+2025-11-06,171612,Curve,ve
+2025-11-07,364374,Curve,ve
+2025-11-08,54585,Curve,ve
+2025-11-09,232660,Curve,ve
+2025-11-10,200738,Curve,ve
+2025-11-11,184524,Curve,ve
+2025-11-12,213088,Curve,ve
+2025-11-13,531751,Curve,ve
+2025-11-14,410780,Curve,ve
+2025-11-15,96463,Curve,ve
+2025-11-16,265057,Curve,ve
+2025-11-17,258379,Curve,ve
+2025-11-18,335796,Curve,ve
+2025-11-19,344877,Curve,ve
+2025-11-20,618178,Curve,ve
+2025-11-21,792956,Curve,ve
+2025-11-22,65106,Curve,ve
+2025-11-23,208344,Curve,ve
+2025-11-24,189425,Curve,ve
+2025-11-25,131730,Curve,ve
+2025-11-26,173642,Curve,ve
+2025-11-27,115115,Curve,ve
+2025-11-28,144298,Curve,ve
+2025-11-29,39125,Curve,ve
+2025-11-30,31174,Curve,ve
+2025-12-01,452355,Curve,ve
+2025-12-02,414153,Curve,ve
+2025-12-03,173867,Curve,ve
+2025-12-04,250495,Curve,ve
+2025-12-05,486048,Curve,ve
+2025-12-06,84875,Curve,ve
+2025-12-07,211948,Curve,ve
+2025-12-08,467757,Curve,ve
+2025-12-09,429988,Curve,ve
+2025-12-10,355251,Curve,ve
+2025-12-11,546141,Curve,ve
+2025-12-12,452786,Curve,ve
+2025-12-13,24123,Curve,ve
+2025-12-14,266013,Curve,ve
+2025-12-15,377363,Curve,ve
+2025-12-16,181789,Curve,ve
+2025-12-17,1291464,Curve,ve
+2025-12-18,473820,Curve,ve
+2025-12-19,650899,Curve,ve
+2025-12-20,36299,Curve,ve
+2025-12-21,111580,Curve,ve
+2025-12-22,207457,Curve,ve
+2025-12-23,126076,Curve,ve
+2025-12-24,194041,Curve,ve
+2025-12-25,35790,Curve,ve
+2025-06-27,14939,Pendle,ve
+2025-06-28,14981,Pendle,ve
+2025-06-29,14767,Pendle,ve
+2025-06-30,21875,Pendle,ve
+2025-07-01,13065,Pendle,ve
+2025-07-02,22266,Pendle,ve
+2025-07-03,14447,Pendle,ve
+2025-07-04,10486,Pendle,ve
+2025-07-05,12625,Pendle,ve
+2025-07-06,9313,Pendle,ve
+2025-07-07,32234,Pendle,ve
+2025-07-08,44797,Pendle,ve
+2025-07-09,26782,Pendle,ve
+2025-07-10,33188,Pendle,ve
+2025-07-11,61093,Pendle,ve
+2025-07-12,35304,Pendle,ve
+2025-07-13,23547,Pendle,ve
+2025-07-14,40713,Pendle,ve
+2025-07-15,24299,Pendle,ve
+2025-07-16,1489748,Pendle,ve
+2025-07-17,52603,Pendle,ve
+2025-07-18,48482,Pendle,ve
+2025-07-19,46851,Pendle,ve
+2025-07-20,50609,Pendle,ve
+2025-07-21,43162,Pendle,ve
+2025-07-22,118145,Pendle,ve
+2025-07-23,81181,Pendle,ve
+2025-07-24,57779,Pendle,ve
+2025-07-25,262247,Pendle,ve
+2025-07-26,48076,Pendle,ve
+2025-07-27,124557,Pendle,ve
+2025-07-28,62599,Pendle,ve
+2025-07-29,65848,Pendle,ve
+2025-07-30,609284,Pendle,ve
+2025-07-31,189901,Pendle,ve
+2025-08-01,115939,Pendle,ve
+2025-08-02,56756,Pendle,ve
+2025-08-03,44369,Pendle,ve
+2025-08-04,77490,Pendle,ve
+2025-08-05,49722,Pendle,ve
+2025-08-06,378316,Pendle,ve
+2025-08-07,86190,Pendle,ve
+2025-08-08,63840,Pendle,ve
+2025-08-09,99658,Pendle,ve
+2025-08-10,67468,Pendle,ve
+2025-08-11,100799,Pendle,ve
+2025-08-12,104556,Pendle,ve
+2025-08-13,104627,Pendle,ve
+2025-08-14,122370,Pendle,ve
+2025-08-15,421237,Pendle,ve
+2025-08-16,47361,Pendle,ve
+2025-08-17,41817,Pendle,ve
+2025-08-18,68839,Pendle,ve
+2025-08-19,65278,Pendle,ve
+2025-08-20,49394,Pendle,ve
+2025-08-21,2034679,Pendle,ve
+2025-08-22,1066293,Pendle,ve
+2025-08-23,50398,Pendle,ve
+2025-08-24,52180,Pendle,ve
+2025-08-25,34232,Pendle,ve
+2025-08-26,71466,Pendle,ve
+2025-08-27,606859,Pendle,ve
+2025-08-28,101322,Pendle,ve
+2025-08-29,45361,Pendle,ve
+2025-08-30,44044,Pendle,ve
+2025-08-31,51750,Pendle,ve
+2025-09-01,51279,Pendle,ve
+2025-09-02,93234,Pendle,ve
+2025-09-03,82424,Pendle,ve
+2025-09-04,117514,Pendle,ve
+2025-09-05,67635,Pendle,ve
+2025-09-06,80565,Pendle,ve
+2025-09-07,55742,Pendle,ve
+2025-09-08,58112,Pendle,ve
+2025-09-09,81357,Pendle,ve
+2025-09-10,58868,Pendle,ve
+2025-09-11,100224,Pendle,ve
+2025-09-12,78566,Pendle,ve
+2025-09-13,61329,Pendle,ve
+2025-09-14,47601,Pendle,ve
+2025-09-15,85835,Pendle,ve
+2025-09-16,93085,Pendle,ve
+2025-09-17,2896642,Pendle,ve
+2025-09-18,448477,Pendle,ve
+2025-09-19,101651,Pendle,ve
+2025-09-20,73328,Pendle,ve
+2025-09-21,61766,Pendle,ve
+2025-09-22,78665,Pendle,ve
+2025-09-23,72366,Pendle,ve
+2025-09-24,316024,Pendle,ve
+2025-09-25,280521,Pendle,ve
+2025-09-26,163515,Pendle,ve
+2025-09-27,79682,Pendle,ve
+2025-09-28,69776,Pendle,ve
+2025-09-29,131223,Pendle,ve
+2025-09-30,104433,Pendle,ve
+2025-10-01,79773,Pendle,ve
+2025-10-02,66706,Pendle,ve
+2025-10-03,46978,Pendle,ve
+2025-10-04,48634,Pendle,ve
+2025-10-05,34330,Pendle,ve
+2025-10-06,65152,Pendle,ve
+2025-10-07,70367,Pendle,ve
+2025-10-08,54062,Pendle,ve
+2025-10-09,40385,Pendle,ve
+2025-10-10,53663,Pendle,ve
+2025-10-11,89616,Pendle,ve
+2025-10-12,34807,Pendle,ve
+2025-10-13,29713,Pendle,ve
+2025-10-14,1552176,Pendle,ve
+2025-10-15,61441,Pendle,ve
+2025-10-16,40486,Pendle,ve
+2025-10-17,42562,Pendle,ve
+2025-10-18,28126,Pendle,ve
+2025-10-19,37632,Pendle,ve
+2025-10-20,28796,Pendle,ve
+2025-10-21,21233,Pendle,ve
+2025-10-22,26695,Pendle,ve
+2025-10-23,79368,Pendle,ve
+2025-10-24,31658,Pendle,ve
+2025-10-25,16782,Pendle,ve
+2025-10-26,24416,Pendle,ve
+2025-10-27,39796,Pendle,ve
+2025-10-28,38008,Pendle,ve
+2025-10-29,899065,Pendle,ve
+2025-10-30,46562,Pendle,ve
+2025-10-31,33938,Pendle,ve
+2025-11-01,14321,Pendle,ve
+2025-11-02,35576,Pendle,ve
+2025-11-03,39510,Pendle,ve
+2025-11-04,63942,Pendle,ve
+2025-11-05,45909,Pendle,ve
+2025-11-06,27902,Pendle,ve
+2025-11-07,46417,Pendle,ve
+2025-11-08,72409,Pendle,ve
+2025-11-09,19772,Pendle,ve
+2025-11-10,44322,Pendle,ve
+2025-11-11,50514,Pendle,ve
+2025-11-12,26800,Pendle,ve
+2025-11-13,20895,Pendle,ve
+2025-11-14,30440,Pendle,ve
+2025-11-15,10596,Pendle,ve
+2025-11-16,10132,Pendle,ve
+2025-11-17,64732,Pendle,ve
+2025-11-18,39507,Pendle,ve
+2025-11-19,37037,Pendle,ve
+2025-11-20,57667,Pendle,ve
+2025-11-21,1212854,Pendle,ve
+2025-11-22,19647,Pendle,ve
+2025-11-23,28784,Pendle,ve
+2025-11-24,35176,Pendle,ve
+2025-11-25,42816,Pendle,ve
+2025-11-26,630829,Pendle,ve
+2025-11-27,120822,Pendle,ve
+2025-11-28,59393,Pendle,ve
+2025-11-29,35103,Pendle,ve
+2025-11-30,15940,Pendle,ve
+2025-12-01,53802,Pendle,ve
+2025-12-02,20082,Pendle,ve
+2025-12-03,18466,Pendle,ve
+2025-12-04,29460,Pendle,ve
+2025-12-05,18459,Pendle,ve
+2025-12-06,14905,Pendle,ve
+2025-12-07,17055,Pendle,ve
+2025-12-08,26564,Pendle,ve
+2025-12-09,29140,Pendle,ve
+2025-12-10,19541,Pendle,ve
+2025-12-11,29766,Pendle,ve
+2025-12-12,23415,Pendle,ve
+2025-12-13,6276,Pendle,ve
+2025-12-14,8575,Pendle,ve
+2025-12-15,36681,Pendle,ve
+2025-12-16,14895,Pendle,ve
+2025-12-17,292907,Pendle,ve
+2025-12-18,122905,Pendle,ve
+2025-12-19,25913,Pendle,ve
+2025-12-20,9722,Pendle,ve
+2025-12-21,11385,Pendle,ve
+2025-12-22,22332,Pendle,ve
+2025-12-23,18307,Pendle,ve
+2025-12-24,386477,Pendle,ve
+2025-06-28,3590,Aave V2,non-ve
+2025-06-29,2870,Aave V2,non-ve
+2025-06-30,2269,Aave V2,non-ve
+2025-07-01,2757,Aave V2,non-ve
+2025-07-02,3170,Aave V2,non-ve
+2025-07-03,3123,Aave V2,non-ve
+2025-07-04,2440,Aave V2,non-ve
+2025-07-05,2979,Aave V2,non-ve
+2025-07-06,2754,Aave V2,non-ve
+2025-07-07,2739,Aave V2,non-ve
+2025-07-08,3205,Aave V2,non-ve
+2025-07-09,2506,Aave V2,non-ve
+2025-07-10,3178,Aave V2,non-ve
+2025-07-11,1817,Aave V2,non-ve
+2025-07-12,3456,Aave V2,non-ve
+2025-07-13,2637,Aave V2,non-ve
+2025-07-14,2783,Aave V2,non-ve
+2025-07-15,2864,Aave V2,non-ve
+2025-07-16,2299,Aave V2,non-ve
+2025-07-17,2899,Aave V2,non-ve
+2025-07-18,2411,Aave V2,non-ve
+2025-07-19,3184,Aave V2,non-ve
+2025-07-20,3103,Aave V2,non-ve
+2025-07-21,2608,Aave V2,non-ve
+2025-07-22,2928,Aave V2,non-ve
+2025-07-23,2539,Aave V2,non-ve
+2025-07-24,2950,Aave V2,non-ve
+2025-07-25,2757,Aave V2,non-ve
+2025-07-26,2357,Aave V2,non-ve
+2025-07-27,2922,Aave V2,non-ve
+2025-07-28,2994,Aave V2,non-ve
+2025-07-29,2521,Aave V2,non-ve
+2025-07-30,2806,Aave V2,non-ve
+2025-07-31,2886,Aave V2,non-ve
+2025-08-01,4264,Aave V2,non-ve
+2025-08-02,2738,Aave V2,non-ve
+2025-08-03,2766,Aave V2,non-ve
+2025-08-04,2156,Aave V2,non-ve
+2025-08-05,2182,Aave V2,non-ve
+2025-08-06,3424,Aave V2,non-ve
+2025-08-07,2416,Aave V2,non-ve
+2025-08-08,2897,Aave V2,non-ve
+2025-08-09,3224,Aave V2,non-ve
+2025-08-10,2501,Aave V2,non-ve
+2025-08-11,3311,Aave V2,non-ve
+2025-08-12,2910,Aave V2,non-ve
+2025-08-13,3102,Aave V2,non-ve
+2025-08-14,2554,Aave V2,non-ve
+2025-08-15,2940,Aave V2,non-ve
+2025-08-16,2829,Aave V2,non-ve
+2025-08-17,2765,Aave V2,non-ve
+2025-08-18,2353,Aave V2,non-ve
+2025-08-19,4251,Aave V2,non-ve
+2025-08-20,2868,Aave V2,non-ve
+2025-08-21,2900,Aave V2,non-ve
+2025-08-22,2514,Aave V2,non-ve
+2025-08-23,2977,Aave V2,non-ve
+2025-08-24,3196,Aave V2,non-ve
+2025-08-25,2866,Aave V2,non-ve
+2025-08-26,2340,Aave V2,non-ve
+2025-08-27,3137,Aave V2,non-ve
+2025-08-28,2440,Aave V2,non-ve
+2025-08-29,3899,Aave V2,non-ve
+2025-08-30,2255,Aave V2,non-ve
+2025-08-31,1886,Aave V2,non-ve
+2025-09-01,3809,Aave V2,non-ve
+2025-09-02,2364,Aave V2,non-ve
+2025-09-03,3369,Aave V2,non-ve
+2025-09-04,2255,Aave V2,non-ve
+2025-09-05,2663,Aave V2,non-ve
+2025-09-06,2548,Aave V2,non-ve
+2025-09-07,3345,Aave V2,non-ve
+2025-09-08,2146,Aave V2,non-ve
+2025-09-09,2271,Aave V2,non-ve
+2025-09-10,1950,Aave V2,non-ve
+2025-09-11,4182,Aave V2,non-ve
+2025-09-12,2671,Aave V2,non-ve
+2025-09-13,2967,Aave V2,non-ve
+2025-09-14,2467,Aave V2,non-ve
+2025-09-15,2718,Aave V2,non-ve
+2025-09-16,2403,Aave V2,non-ve
+2025-09-17,3853,Aave V2,non-ve
+2025-09-18,2096,Aave V2,non-ve
+2025-09-19,3655,Aave V2,non-ve
+2025-09-20,2681,Aave V2,non-ve
+2025-09-21,3324,Aave V2,non-ve
+2025-09-22,2960,Aave V2,non-ve
+2025-09-23,2332,Aave V2,non-ve
+2025-09-24,3196,Aave V2,non-ve
+2025-09-25,2779,Aave V2,non-ve
+2025-09-26,2379,Aave V2,non-ve
+2025-09-27,2579,Aave V2,non-ve
+2025-09-28,2952,Aave V2,non-ve
+2025-09-29,2253,Aave V2,non-ve
+2025-09-30,2679,Aave V2,non-ve
+2025-10-01,3761,Aave V2,non-ve
+2025-10-02,2913,Aave V2,non-ve
+2025-10-03,1821,Aave V2,non-ve
+2025-10-04,2394,Aave V2,non-ve
+2025-10-05,3433,Aave V2,non-ve
+2025-10-06,3149,Aave V2,non-ve
+2025-10-07,2125,Aave V2,non-ve
+2025-10-08,2653,Aave V2,non-ve
+2025-10-09,3496,Aave V2,non-ve
+2025-10-10,4181,Aave V2,non-ve
+2025-10-11,3486,Aave V2,non-ve
+2025-10-12,3199,Aave V2,non-ve
+2025-10-13,3373,Aave V2,non-ve
+2025-10-14,3690,Aave V2,non-ve
+2025-10-15,2026,Aave V2,non-ve
+2025-10-16,3612,Aave V2,non-ve
+2025-10-17,4349,Aave V2,non-ve
+2025-10-18,2670,Aave V2,non-ve
+2025-10-19,3630,Aave V2,non-ve
+2025-10-20,2697,Aave V2,non-ve
+2025-10-21,4007,Aave V2,non-ve
+2025-10-22,3134,Aave V2,non-ve
+2025-10-23,2366,Aave V2,non-ve
+2025-10-24,2761,Aave V2,non-ve
+2025-10-25,3428,Aave V2,non-ve
+2025-10-26,2006,Aave V2,non-ve
+2025-10-27,2253,Aave V2,non-ve
+2025-10-28,1932,Aave V2,non-ve
+2025-10-29,2452,Aave V2,non-ve
+2025-10-30,2470,Aave V2,non-ve
+2025-10-31,2100,Aave V2,non-ve
+2025-11-01,1573,Aave V2,non-ve
+2025-11-02,2489,Aave V2,non-ve
+2025-11-03,2581,Aave V2,non-ve
+2025-11-04,2079,Aave V2,non-ve
+2025-11-05,1335,Aave V2,non-ve
+2025-11-06,2123,Aave V2,non-ve
+2025-11-07,1903,Aave V2,non-ve
+2025-11-08,2567,Aave V2,non-ve
+2025-11-09,1420,Aave V2,non-ve
+2025-11-10,2340,Aave V2,non-ve
+2025-11-11,1781,Aave V2,non-ve
+2025-11-12,1484,Aave V2,non-ve
+2025-11-13,2621,Aave V2,non-ve
+2025-11-14,1573,Aave V2,non-ve
+2025-11-15,1533,Aave V2,non-ve
+2025-11-16,1786,Aave V2,non-ve
+2025-11-17,1562,Aave V2,non-ve
+2025-11-18,2184,Aave V2,non-ve
+2025-11-19,1449,Aave V2,non-ve
+2025-11-20,1904,Aave V2,non-ve
+2025-11-21,1456,Aave V2,non-ve
+2025-11-22,1379,Aave V2,non-ve
+2025-11-23,1059,Aave V2,non-ve
+2025-11-24,1276,Aave V2,non-ve
+2025-11-25,2039,Aave V2,non-ve
+2025-11-26,1682,Aave V2,non-ve
+2025-11-27,1307,Aave V2,non-ve
+2025-11-28,1050,Aave V2,non-ve
+2025-11-29,1901,Aave V2,non-ve
+2025-11-30,878,Aave V2,non-ve
+2025-12-01,1918,Aave V2,non-ve
+2025-12-02,921,Aave V2,non-ve
+2025-12-03,1601,Aave V2,non-ve
+2025-12-04,1180,Aave V2,non-ve
+2025-12-05,1025,Aave V2,non-ve
+2025-12-06,1353,Aave V2,non-ve
+2025-12-07,843,Aave V2,non-ve
+2025-12-08,2099,Aave V2,non-ve
+2025-12-09,1716,Aave V2,non-ve
+2025-12-10,1288,Aave V2,non-ve
+2025-12-11,1659,Aave V2,non-ve
+2025-12-12,1007,Aave V2,non-ve
+2025-12-13,1180,Aave V2,non-ve
+2025-12-14,1214,Aave V2,non-ve
+2025-12-15,1899,Aave V2,non-ve
+2025-12-16,1605,Aave V2,non-ve
+2025-12-17,1699,Aave V2,non-ve
+2025-12-18,1410,Aave V2,non-ve
+2025-12-19,829,Aave V2,non-ve
+2025-12-20,0,Aave V2,non-ve
+2025-12-21,1084,Aave V2,non-ve
+2025-12-22,1774,Aave V2,non-ve
+2025-12-23,759,Aave V2,non-ve
+2025-12-24,1972,Aave V2,non-ve
+2025-12-25,0,Aave V2,non-ve
+2025-06-27,1242044,Uniswap V3,non-ve
+2025-06-28,768644,Uniswap V3,non-ve
+2025-06-29,973501,Uniswap V3,non-ve
+2025-06-30,1295464,Uniswap V3,non-ve
+2025-07-01,1020716,Uniswap V3,non-ve
+2025-07-02,1177909,Uniswap V3,non-ve
+2025-07-03,1020642,Uniswap V3,non-ve
+2025-07-04,786670,Uniswap V3,non-ve
+2025-07-05,646870,Uniswap V3,non-ve
+2025-07-06,871098,Uniswap V3,non-ve
+2025-07-07,971689,Uniswap V3,non-ve
+2025-07-08,1037942,Uniswap V3,non-ve
+2025-07-09,1526774,Uniswap V3,non-ve
+2025-07-10,1862942,Uniswap V3,non-ve
+2025-07-11,2643122,Uniswap V3,non-ve
+2025-07-12,1560236,Uniswap V3,non-ve
+2025-07-13,1318171,Uniswap V3,non-ve
+2025-07-14,2097510,Uniswap V3,non-ve
+2025-07-15,2232918,Uniswap V3,non-ve
+2025-07-16,2383948,Uniswap V3,non-ve
+2025-07-17,2595072,Uniswap V3,non-ve
+2025-07-18,2898717,Uniswap V3,non-ve
+2025-07-19,1379992,Uniswap V3,non-ve
+2025-07-20,2021925,Uniswap V3,non-ve
+2025-07-21,2284157,Uniswap V3,non-ve
+2025-07-22,2386873,Uniswap V3,non-ve
+2025-07-23,2258914,Uniswap V3,non-ve
+2025-07-24,2422614,Uniswap V3,non-ve
+2025-07-25,2376900,Uniswap V3,non-ve
+2025-07-26,1439126,Uniswap V3,non-ve
+2025-07-27,1865758,Uniswap V3,non-ve
+2025-07-28,2108434,Uniswap V3,non-ve
+2025-07-29,2020371,Uniswap V3,non-ve
+2025-07-30,2075047,Uniswap V3,non-ve
+2025-07-31,2040781,Uniswap V3,non-ve
+2025-08-01,2576332,Uniswap V3,non-ve
+2025-08-02,1805015,Uniswap V3,non-ve
+2025-08-03,1137407,Uniswap V3,non-ve
+2025-08-04,1602388,Uniswap V3,non-ve
+2025-08-05,1857478,Uniswap V3,non-ve
+2025-08-06,1470283,Uniswap V3,non-ve
+2025-08-07,1979636,Uniswap V3,non-ve
+2025-08-08,2027379,Uniswap V3,non-ve
+2025-08-09,2385459,Uniswap V3,non-ve
+2025-08-10,2157802,Uniswap V3,non-ve
+2025-08-11,2661761,Uniswap V3,non-ve
+2025-08-12,2789896,Uniswap V3,non-ve
+2025-08-13,2757289,Uniswap V3,non-ve
+2025-08-14,3404482,Uniswap V3,non-ve
+2025-08-15,2347804,Uniswap V3,non-ve
+2025-08-16,1313198,Uniswap V3,non-ve
+2025-08-17,1610989,Uniswap V3,non-ve
+2025-08-18,2381381,Uniswap V3,non-ve
+2025-08-19,2165884,Uniswap V3,non-ve
+2025-08-20,2112756,Uniswap V3,non-ve
+2025-08-21,1620304,Uniswap V3,non-ve
+2025-08-22,3262853,Uniswap V3,non-ve
+2025-08-23,1761260,Uniswap V3,non-ve
+2025-08-24,2387202,Uniswap V3,non-ve
+2025-08-25,3159763,Uniswap V3,non-ve
+2025-08-26,2383687,Uniswap V3,non-ve
+2025-08-27,2524553,Uniswap V3,non-ve
+2025-08-28,1732270,Uniswap V3,non-ve
+2025-08-29,2285438,Uniswap V3,non-ve
+2025-08-30,1135770,Uniswap V3,non-ve
+2025-08-31,1195080,Uniswap V3,non-ve
+2025-09-01,3048743,Uniswap V3,non-ve
+2025-09-02,2248761,Uniswap V3,non-ve
+2025-09-03,1560700,Uniswap V3,non-ve
+2025-09-04,1908037,Uniswap V3,non-ve
+2025-09-05,2257809,Uniswap V3,non-ve
+2025-09-06,1112574,Uniswap V3,non-ve
+2025-09-07,965159,Uniswap V3,non-ve
+2025-09-08,1716317,Uniswap V3,non-ve
+2025-09-09,1973347,Uniswap V3,non-ve
+2025-09-10,2050211,Uniswap V3,non-ve
+2025-09-11,1767081,Uniswap V3,non-ve
+2025-09-12,1872630,Uniswap V3,non-ve
+2025-09-13,1563087,Uniswap V3,non-ve
+2025-09-14,1213131,Uniswap V3,non-ve
+2025-09-15,2156707,Uniswap V3,non-ve
+2025-09-16,1745566,Uniswap V3,non-ve
+2025-09-17,2290350,Uniswap V3,non-ve
+2025-09-18,1880955,Uniswap V3,non-ve
+2025-09-19,1828189,Uniswap V3,non-ve
+2025-09-20,1476692,Uniswap V3,non-ve
+2025-09-21,1516519,Uniswap V3,non-ve
+2025-09-22,3152904,Uniswap V3,non-ve
+2025-09-23,1920445,Uniswap V3,non-ve
+2025-09-24,2147600,Uniswap V3,non-ve
+2025-09-25,3295302,Uniswap V3,non-ve
+2025-09-26,2715669,Uniswap V3,non-ve
+2025-09-27,2074191,Uniswap V3,non-ve
+2025-09-28,1820098,Uniswap V3,non-ve
+2025-09-29,2324005,Uniswap V3,non-ve
+2025-09-30,2148848,Uniswap V3,non-ve
+2025-10-01,2209455,Uniswap V3,non-ve
+2025-10-02,2185470,Uniswap V3,non-ve
+2025-10-03,2453627,Uniswap V3,non-ve
+2025-10-04,1472724,Uniswap V3,non-ve
+2025-10-05,1870615,Uniswap V3,non-ve
+2025-10-06,2725146,Uniswap V3,non-ve
+2025-10-07,3112826,Uniswap V3,non-ve
+2025-10-08,2351701,Uniswap V3,non-ve
+2025-10-09,3216288,Uniswap V3,non-ve
+2025-10-10,7234518,Uniswap V3,non-ve
+2025-10-11,3630666,Uniswap V3,non-ve
+2025-10-12,3288632,Uniswap V3,non-ve
+2025-10-13,2914325,Uniswap V3,non-ve
+2025-10-14,3334692,Uniswap V3,non-ve
+2025-10-15,2681665,Uniswap V3,non-ve
+2025-10-16,2596977,Uniswap V3,non-ve
+2025-10-17,2879728,Uniswap V3,non-ve
+2025-10-18,1216282,Uniswap V3,non-ve
+2025-10-19,1651156,Uniswap V3,non-ve
+2025-10-20,2155752,Uniswap V3,non-ve
+2025-10-21,3300244,Uniswap V3,non-ve
+2025-10-22,2326557,Uniswap V3,non-ve
+2025-10-23,1939636,Uniswap V3,non-ve
+2025-10-24,2236972,Uniswap V3,non-ve
+2025-10-25,2042267,Uniswap V3,non-ve
+2025-10-26,2177351,Uniswap V3,non-ve
+2025-10-27,2555884,Uniswap V3,non-ve
+2025-10-28,2178247,Uniswap V3,non-ve
+2025-10-29,2281498,Uniswap V3,non-ve
+2025-10-30,2559590,Uniswap V3,non-ve
+2025-10-31,1838772,Uniswap V3,non-ve
+2025-11-01,710672,Uniswap V3,non-ve
+2025-11-02,1187057,Uniswap V3,non-ve
+2025-11-03,2418750,Uniswap V3,non-ve
+2025-11-04,3622675,Uniswap V3,non-ve
+2025-11-05,2084842,Uniswap V3,non-ve
+2025-11-06,1863904,Uniswap V3,non-ve
+2025-11-07,2665820,Uniswap V3,non-ve
+2025-11-08,1688305,Uniswap V3,non-ve
+2025-11-09,1596668,Uniswap V3,non-ve
+2025-11-10,1991510,Uniswap V3,non-ve
+2025-11-11,2246528,Uniswap V3,non-ve
+2025-11-12,2315060,Uniswap V3,non-ve
+2025-11-13,2927940,Uniswap V3,non-ve
+2025-11-14,2842512,Uniswap V3,non-ve
+2025-11-15,918026,Uniswap V3,non-ve
+2025-11-16,1751729,Uniswap V3,non-ve
+2025-11-17,2498560,Uniswap V3,non-ve
+2025-11-18,2518686,Uniswap V3,non-ve
+2025-11-19,1900661,Uniswap V3,non-ve
+2025-11-20,2205169,Uniswap V3,non-ve
+2025-11-21,2599200,Uniswap V3,non-ve
+2025-11-22,1297939,Uniswap V3,non-ve
+2025-11-23,1198390,Uniswap V3,non-ve
+2025-11-24,1789324,Uniswap V3,non-ve
+2025-11-25,1275243,Uniswap V3,non-ve
+2025-11-26,1614054,Uniswap V3,non-ve
+2025-11-27,1122842,Uniswap V3,non-ve
+2025-11-28,1288217,Uniswap V3,non-ve
+2025-11-29,793182,Uniswap V3,non-ve
+2025-11-30,764349,Uniswap V3,non-ve
+2025-12-01,1663781,Uniswap V3,non-ve
+2025-12-02,1442178,Uniswap V3,non-ve
+2025-12-03,1607143,Uniswap V3,non-ve
+2025-12-04,1446177,Uniswap V3,non-ve
+2025-12-05,1259133,Uniswap V3,non-ve
+2025-12-06,639690,Uniswap V3,non-ve
+2025-12-07,1129736,Uniswap V3,non-ve
+2025-12-08,1226610,Uniswap V3,non-ve
+2025-12-09,1363992,Uniswap V3,non-ve
+2025-12-10,1633521,Uniswap V3,non-ve
+2025-12-11,2004809,Uniswap V3,non-ve
+2025-12-12,1226471,Uniswap V3,non-ve
+2025-12-13,626659,Uniswap V3,non-ve
+2025-12-14,790649,Uniswap V3,non-ve
+2025-12-15,1537390,Uniswap V3,non-ve
+2025-12-16,1311833,Uniswap V3,non-ve
+2025-12-17,1464398,Uniswap V3,non-ve
+2025-12-18,1479400,Uniswap V3,non-ve
+2025-12-19,1268218,Uniswap V3,non-ve
+2025-12-20,509487,Uniswap V3,non-ve
+2025-12-21,734621,Uniswap V3,non-ve
+2025-12-22,1269889,Uniswap V3,non-ve
+2025-12-23,892301,Uniswap V3,non-ve
+2025-12-24,707023,Uniswap V3,non-ve
+2025-06-27,905146,Sky Lending,non-ve
+2025-06-28,908476,Sky Lending,non-ve
+2025-06-29,905327,Sky Lending,non-ve
+2025-06-30,922049,Sky Lending,non-ve
+2025-07-01,930873,Sky Lending,non-ve
+2025-07-02,934531,Sky Lending,non-ve
+2025-07-03,942517,Sky Lending,non-ve
+2025-07-04,951678,Sky Lending,non-ve
+2025-07-05,950613,Sky Lending,non-ve
+2025-07-06,950667,Sky Lending,non-ve
+2025-07-07,951183,Sky Lending,non-ve
+2025-07-08,961187,Sky Lending,non-ve
+2025-07-09,959139,Sky Lending,non-ve
+2025-07-10,969132,Sky Lending,non-ve
+2025-07-11,948900,Sky Lending,non-ve
+2025-07-12,933208,Sky Lending,non-ve
+2025-07-13,934877,Sky Lending,non-ve
+2025-07-14,909367,Sky Lending,non-ve
+2025-07-15,901976,Sky Lending,non-ve
+2025-07-16,907428,Sky Lending,non-ve
+2025-07-17,894832,Sky Lending,non-ve
+2025-07-18,899973,Sky Lending,non-ve
+2025-07-19,898754,Sky Lending,non-ve
+2025-07-20,905732,Sky Lending,non-ve
+2025-07-21,995596,Sky Lending,non-ve
+2025-07-22,1003117,Sky Lending,non-ve
+2025-07-23,1045049,Sky Lending,non-ve
+2025-07-24,1050413,Sky Lending,non-ve
+2025-07-25,1091511,Sky Lending,non-ve
+2025-07-26,1097252,Sky Lending,non-ve
+2025-07-27,1092098,Sky Lending,non-ve
+2025-07-28,1077316,Sky Lending,non-ve
+2025-07-29,1213969,Sky Lending,non-ve
+2025-07-30,1206801,Sky Lending,non-ve
+2025-07-31,1200630,Sky Lending,non-ve
+2025-08-01,1200362,Sky Lending,non-ve
+2025-08-02,1193345,Sky Lending,non-ve
+2025-08-03,1195540,Sky Lending,non-ve
+2025-08-04,1238696,Sky Lending,non-ve
+2025-08-05,1252606,Sky Lending,non-ve
+2025-08-06,1249447,Sky Lending,non-ve
+2025-08-07,1251816,Sky Lending,non-ve
+2025-08-08,1265131,Sky Lending,non-ve
+2025-08-09,1268859,Sky Lending,non-ve
+2025-08-10,1268899,Sky Lending,non-ve
+2025-08-11,1155506,Sky Lending,non-ve
+2025-08-12,1140644,Sky Lending,non-ve
+2025-08-13,1131283,Sky Lending,non-ve
+2025-08-14,1105799,Sky Lending,non-ve
+2025-08-15,1121062,Sky Lending,non-ve
+2025-08-16,1140141,Sky Lending,non-ve
+2025-08-17,1150973,Sky Lending,non-ve
+2025-08-18,1202668,Sky Lending,non-ve
+2025-08-19,1209323,Sky Lending,non-ve
+2025-08-20,1202679,Sky Lending,non-ve
+2025-08-21,1190645,Sky Lending,non-ve
+2025-08-22,1193603,Sky Lending,non-ve
+2025-08-23,1195042,Sky Lending,non-ve
+2025-08-24,1209030,Sky Lending,non-ve
+2025-08-25,1197440,Sky Lending,non-ve
+2025-08-26,1211015,Sky Lending,non-ve
+2025-08-27,1221243,Sky Lending,non-ve
+2025-08-28,1222794,Sky Lending,non-ve
+2025-08-29,1217999,Sky Lending,non-ve
+2025-08-30,1212346,Sky Lending,non-ve
+2025-08-31,1208895,Sky Lending,non-ve
+2025-09-01,1244400,Sky Lending,non-ve
+2025-09-02,1249173,Sky Lending,non-ve
+2025-09-03,1269200,Sky Lending,non-ve
+2025-09-04,1286044,Sky Lending,non-ve
+2025-09-05,1279960,Sky Lending,non-ve
+2025-09-06,1274933,Sky Lending,non-ve
+2025-09-07,1205450,Sky Lending,non-ve
+2025-09-08,1199286,Sky Lending,non-ve
+2025-09-09,1212661,Sky Lending,non-ve
+2025-09-10,1203420,Sky Lending,non-ve
+2025-09-11,1203451,Sky Lending,non-ve
+2025-09-12,1275002,Sky Lending,non-ve
+2025-09-13,1250879,Sky Lending,non-ve
+2025-09-14,1247437,Sky Lending,non-ve
+2025-09-15,1259329,Sky Lending,non-ve
+2025-09-16,1237924,Sky Lending,non-ve
+2025-09-17,1236046,Sky Lending,non-ve
+2025-09-18,1225784,Sky Lending,non-ve
+2025-09-19,1251503,Sky Lending,non-ve
+2025-09-20,1201591,Sky Lending,non-ve
+2025-09-21,1210971,Sky Lending,non-ve
+2025-09-22,1209252,Sky Lending,non-ve
+2025-09-23,1190531,Sky Lending,non-ve
+2025-09-24,1173667,Sky Lending,non-ve
+2025-09-25,1125536,Sky Lending,non-ve
+2025-09-26,1157295,Sky Lending,non-ve
+2025-09-27,1139373,Sky Lending,non-ve
+2025-09-28,1176705,Sky Lending,non-ve
+2025-09-29,1155682,Sky Lending,non-ve
+2025-09-30,1141537,Sky Lending,non-ve
+2025-10-01,1103946,Sky Lending,non-ve
+2025-10-02,1090379,Sky Lending,non-ve
+2025-10-03,1092587,Sky Lending,non-ve
+2025-10-04,1094460,Sky Lending,non-ve
+2025-10-05,1124484,Sky Lending,non-ve
+2025-10-06,1130986,Sky Lending,non-ve
+2025-10-07,1144689,Sky Lending,non-ve
+2025-10-08,1130608,Sky Lending,non-ve
+2025-10-09,1129979,Sky Lending,non-ve
+2025-10-10,1112687,Sky Lending,non-ve
+2025-10-11,1088282,Sky Lending,non-ve
+2025-10-12,1127281,Sky Lending,non-ve
+2025-10-13,1134325,Sky Lending,non-ve
+2025-10-14,1134837,Sky Lending,non-ve
+2025-10-15,1104960,Sky Lending,non-ve
+2025-10-16,1115280,Sky Lending,non-ve
+2025-10-17,1122119,Sky Lending,non-ve
+2025-10-18,1115204,Sky Lending,non-ve
+2025-10-19,1133182,Sky Lending,non-ve
+2025-10-20,1143175,Sky Lending,non-ve
+2025-10-21,1208472,Sky Lending,non-ve
+2025-10-22,1207160,Sky Lending,non-ve
+2025-10-23,1204490,Sky Lending,non-ve
+2025-10-24,1225997,Sky Lending,non-ve
+2025-10-25,1230061,Sky Lending,non-ve
+2025-10-26,1231339,Sky Lending,non-ve
+2025-10-27,1240356,Sky Lending,non-ve
+2025-10-28,1250249,Sky Lending,non-ve
+2025-10-29,1239312,Sky Lending,non-ve
+2025-10-30,1223720,Sky Lending,non-ve
+2025-10-31,1198032,Sky Lending,non-ve
+2025-11-01,1167201,Sky Lending,non-ve
+2025-11-02,1156671,Sky Lending,non-ve
+2025-11-03,1188182,Sky Lending,non-ve
+2025-11-04,1171578,Sky Lending,non-ve
+2025-11-05,1187277,Sky Lending,non-ve
+2025-11-06,1180770,Sky Lending,non-ve
+2025-11-07,1185917,Sky Lending,non-ve
+2025-11-08,1175191,Sky Lending,non-ve
+2025-11-09,1181335,Sky Lending,non-ve
+2025-11-10,1191000,Sky Lending,non-ve
+2025-11-11,1212968,Sky Lending,non-ve
+2025-11-12,1207821,Sky Lending,non-ve
+2025-11-13,1207617,Sky Lending,non-ve
+2025-11-14,1194497,Sky Lending,non-ve
+2025-11-15,1189616,Sky Lending,non-ve
+2025-11-16,1185944,Sky Lending,non-ve
+2025-11-17,1182899,Sky Lending,non-ve
+2025-11-18,1168298,Sky Lending,non-ve
+2025-11-19,1182461,Sky Lending,non-ve
+2025-11-20,1157430,Sky Lending,non-ve
+2025-11-21,1103158,Sky Lending,non-ve
+2025-11-22,1183219,Sky Lending,non-ve
+2025-11-23,1206765,Sky Lending,non-ve
+2025-11-24,1229278,Sky Lending,non-ve
+2025-11-25,1221274,Sky Lending,non-ve
+2025-11-26,1254327,Sky Lending,non-ve
+2025-11-27,1276963,Sky Lending,non-ve
+2025-11-28,1278333,Sky Lending,non-ve
+2025-11-29,1303944,Sky Lending,non-ve
+2025-11-30,465173,Sky Lending,non-ve
+2025-12-01,1305780,Sky Lending,non-ve
+2025-12-02,1275728,Sky Lending,non-ve
+2025-12-03,1257730,Sky Lending,non-ve
+2025-12-04,1237572,Sky Lending,non-ve
+2025-12-05,1223661,Sky Lending,non-ve
+2025-12-06,1218392,Sky Lending,non-ve
+2025-12-07,1212178,Sky Lending,non-ve
+2025-12-08,1209548,Sky Lending,non-ve
+2025-12-09,1229028,Sky Lending,non-ve
+2025-12-10,1231676,Sky Lending,non-ve
+2025-12-11,1250870,Sky Lending,non-ve
+2025-12-12,1188709,Sky Lending,non-ve
+2025-12-13,1189979,Sky Lending,non-ve
+2025-12-14,1182549,Sky Lending,non-ve
+2025-12-15,1178505,Sky Lending,non-ve
+2025-12-16,1152776,Sky Lending,non-ve
+2025-12-17,1129690,Sky Lending,non-ve
+2025-12-18,1121077,Sky Lending,non-ve
+2025-12-19,1118231,Sky Lending,non-ve
+2025-12-20,1121007,Sky Lending,non-ve
+2025-12-21,1120125,Sky Lending,non-ve
+2025-12-22,1147939,Sky Lending,non-ve
+2025-12-23,1128497,Sky Lending,non-ve
+2025-12-24,1134979,Sky Lending,non-ve
